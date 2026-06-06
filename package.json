@@ -1,0 +1,23 @@
+{
+  "name": "@bugrahvn/kinetics",
+  "version": "1.0.0",
+  "description": "High-performance Node.js SDK for centralized calorie, nutrition, and exercise tracking with HMAC-SHA256 signing.",
+  "main": "lib/index.js",
+  "scripts": {
+    "test": "node test-sdk.js"
+  },
+  "keywords": [
+    "fitness",
+    "nutrition",
+    "sdk",
+    "api-client",
+    "hmac",
+    "calorie-tracker"
+  ],
+  "author": "Buğrahan Şimşek",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bugrahvn/kinetics-js.git"
+  }
+}
